@@ -43,7 +43,7 @@ export default function Home() {
     <main className="min-h-screen bg-[#080F1E] text-white">
       <nav className="mx-auto flex max-w-7xl items-center justify-between px-6 py-6">
         <a href="#" className="text-2xl font-bold tracking-tight">
-          Copper<span className="text-[#328BFF]">Grid</span>
+          <span className="text-[#C47A45]">Copper</span><span className="text-[#328BFF]">Grid</span>
           <span className="text-[#328BFF]"></span>
         </a>
 
@@ -364,7 +364,7 @@ export default function Home() {
       <footer className="border-t border-white/10 px-6 py-8">
         <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-4 text-sm text-slate-500">
           <span className="text-lg font-bold text-white">
-            Copper<span className="text-[#328BFF]">Grid</span>
+            <span className="text-[#C47A45]">Copper</span><span className="text-[#328BFF]">Grid</span>
           </span>
           <span>© 2026 CopperGrid IT. All rights reserved.</span>
         </div>

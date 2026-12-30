@@ -10,7 +10,7 @@ export default function ContactPage() {
     <main className="min-h-screen bg-[#080F1E] px-6 py-12 text-white">
       <div className="mx-auto max-w-5xl">
         <a href="/" className="text-2xl font-bold">
-          Copper<span className="text-[#328BFF]">Grid.</span>
+          <span className="text-[#C47A45]">Copper</span><span className="text-[#328BFF]">Grid.</span>
         </a>
 
         <div className="mt-20 grid gap-16 md:grid-cols-2">
