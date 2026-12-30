@@ -51,7 +51,7 @@ export default function Home() {
           <a href="#services" className="hover:text-white">Services</a>
           <a href="#pricing" className="hover:text-white">Pricing</a>
           <a href="#about" className="hover:text-white">About</a>
-          <a href="#contact" className="hover:text-white">Contact</a>
+          <a href="/contact" className="hover:text-white">Contact</a>
         </div>
 
         <a
