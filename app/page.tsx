@@ -353,7 +353,7 @@ export default function Home() {
   </a>
 </div>
           <a
-            href="mailto:CopperGrid ITslc@gmail.com"
+            href="mailto:coppergridslc@gmail.com"
             className="mt-9 inline-block rounded-lg bg-[#328BFF] px-8 py-4 font-semibold hover:bg-[#256FD1]"
           >
             Contact CopperGrid IT

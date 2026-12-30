@@ -31,10 +31,10 @@ export default function ContactPage() {
             <div className="mt-10">
               <p className="text-sm text-slate-400">Email us directly</p>
               <a
-                href="mailto:CopperGrid ITslc@gmail.com"
+                href="mailto:coppergridslc@gmail.com"
                 className="mt-2 inline-block text-lg font-semibold text-[#328BFF] hover:text-[#256FD1]"
               >
-                CopperGrid ITslc@gmail.com
+                CopperGridslc@gmail.com
               </a>
             </div>
 
@@ -154,7 +154,7 @@ export default function ContactPage() {
 
                   <button
                     type="submit"
-                    className="w-full rounded-lg bg-[#328BFF] py-4 font-semibold hover:bg-[#256FD1]"
+                    className="w-full rounded-lg bg-blue-600 py-4 font-semibold hover:bg-blue-500"
                   >
                     Submit Inquiry
                   </button>
